@@ -81,4 +81,4 @@ During the development of this project, I deepened my understanding of:
 - **State Management:** Seamlessly merging REST API data with real-time WebSocket payloads inside React's lifecycle hooks.
 
 ---
-*Created by [Your Name](https://github.com/yourusername)*
+*Created by Axel Lopez (https://github.com/MarcoDianapoli)*
